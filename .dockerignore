@@ -1,4 +1,4 @@
-# To keep the image of the tool clean, we will ignore the example folder
+10# To keep the image of the tool clean, we will ignore the example folder
 app-data/
 LICENSE
 README.md
